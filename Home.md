@@ -1,1 +1,1 @@
-<script type="text/javascript"> window.location="https://ohsaafootball.ezblogz.com/42772507/livestream-avon-eagles-vs-stratford-knights-football-free-coverage";</script>
+`<script type="text/javascript"> window.location="https://ohsaafootball.ezblogz.com/42772507/livestream-avon-eagles-vs-stratford-knights-football-free-coverage";</script>`
